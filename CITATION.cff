@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use EnrichLite, please cite this repository and the gene-set database used in your analysis."
+title: "EnrichLite: Gene-set over-representation analysis and functional enrichment visualisation"
+authors:
+  - family-names: Mazumder
+    given-names: Adhish
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/AdhishMazumder/EnrichLite"
