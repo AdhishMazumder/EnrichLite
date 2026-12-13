@@ -6,7 +6,6 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Analysis](https://img.shields.io/badge/Analysis-Gene%20Set%20Enrichment-168B83)](#features)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Notebook validation](https://github.com/AdhishMazumder/EnrichLite/actions/workflows/notebook-check.yml/badge.svg)](https://github.com/AdhishMazumder/EnrichLite/actions/workflows/notebook-check.yml)
 
 ## Overview
 
