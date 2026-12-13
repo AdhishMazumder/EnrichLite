@@ -131,9 +131,9 @@ If you use or adapt this project, cite the repository and the gene-set database 
 
 **Adhish Mazumder**
 
-- GitHub: https://github.com/AdhishMazumder
-- Google Scholar: https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en
-- ResearchGate: https://www.researchgate.net/profile/Adhish-Mazumder-2
+- GitHub: [AdhishMazumder](https://github.com/AdhishMazumder)
+- Google Scholar: [Profile](https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en)
+- ResearchGate: [Profile](https://www.researchgate.net/profile/Adhish-Mazumder-2)
 
 ## License
 
